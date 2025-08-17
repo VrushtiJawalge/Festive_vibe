@@ -1,0 +1,123 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f0fff0;
+  margin: 0;
+  padding: 0;
+}
+.heading {
+  margin: 30px 0;
+  font-size: 30px;
+  color: #2e7d32;
+  font-weight: bold;
+}
+.product-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: space-evenly;
+  padding: 0 20px 50px 20px;
+}
+.product-card {
+  height: auto;
+  max-width: 300px;
+  width: 100%;
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.product-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+}
+.product-card img {
+  width: 100%;
+  max-height: 350px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+.product-card h3 {
+  margin: 10px 0 5px;
+  font-size: 18px;
+  color: #2e7d32;
+}
+.product-card p {
+  font-size: 14px;
+  color: #444;
+  margin: 5px 0;
+}
+.price {
+  font-weight: bold;
+  color: #c2185b;
+  margin-top: 5px;
+  font-size: 16px;
+}
+.cart-btn {
+  margin-top: 10px;
+  background: #c2185b;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.cart-btn:hover {
+  background: #2e7d32;
+}
+.back-link {
+  margin: 40px 0;
+}
+.back-link a {
+  text-decoration: none;
+  background: #c2185b;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+.back-link a:hover {
+  background: #2e7d32;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .product-container {
+    gap: 20px;
+  }
+}
+@media (max-width: 768px) {
+  .heading {
+    font-size: 26px;
+  }
+  .product-card {
+    max-width: 90%;
+  }
+  .product-card img {
+    max-height: 300px;
+  }
+}
+@media (max-width: 480px) {
+  .heading {
+    font-size: 22px;
+  }
+  .product-card h3 {
+    font-size: 16px;
+  }
+  .product-card p, .price {
+    font-size: 13px;
+  }
+  .cart-btn {
+    font-size: 13px;
+    padding: 7px 12px;
+  }
+  .back-link a {
+    font-size: 14px;
+    padding: 8px 14px;
+  }
+}
